@@ -1,0 +1,1 @@
+This page describes about Kognifai Connector SDK 
