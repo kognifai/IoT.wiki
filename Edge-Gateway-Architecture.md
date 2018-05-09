@@ -1,0 +1,1 @@
+This page describes the edge Gateway archietecture
