@@ -1,0 +1,1 @@
+Sending serialized data to the edge gateway
