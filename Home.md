@@ -1,13 +1,13 @@
 Welcome to the IoT_Documentation wiki! 
 
 Explore these pages to know more about IoT and Edge Connectors. In this section, we talk about:
-|
-[What is IoT](https://github.com/kognifai/IoT_Documentation/wiki#what-is-iot-)
 
-[What can you achieve with Kognifai IoT Platform?](https://github.com/kognifai/IoT_Documentation/wiki#what-can-you-achieve-with-kognifai-iot-platform?)
+|[What is IoT](https://github.com/kognifai/IoT_Documentation/wiki#what-is-iot-)|
 
-[Part and Parcel of Kognifai IoT platform](https://github.com/kognifai/IoT_Documentation/wiki#part-and-parcel-of-kognifai-iot-platform)
-|
+|[What can you achieve with Kognifai IoT Platform?](https://github.com/kognifai/IoT_Documentation/wiki#what-can-you-achieve-with-kognifai-iot-platform?)|
+
+|[Part and Parcel of Kognifai IoT platform](https://github.com/kognifai/IoT_Documentation/wiki#part-and-parcel-of-kognifai-iot-platform)|
+
 # What is IoT ?
 
 The Internet of things (IoT) is the inter-networking of physical devices, vehicles, buildings, and other items, embedded with electronics, software, sensors, actuators, and network connectivity that enable them to collect and exchange data. IoT Platforms form the basis for development of scalable IoT applications and services that connect the real and virtual worlds between those physical devices, systems and people. The Kognifai IoT platform is includes  software running at the edge, integrating the edge systems with the cloud, and also the tools in the cloud required to securely manage your edge installations in a safe and secure manner.
