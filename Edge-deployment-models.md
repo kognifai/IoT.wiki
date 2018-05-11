@@ -11,4 +11,4 @@ There are several variants of how a lightweight edge solution might be deployed:
 
 **2.**	Kongsberg EdgeGateway deployed with one or more endpoints to which third party systems can send data. The Kognifai EdgeGateway supports a MQTT endpoint and there is a connector SDK which will help third parties go get started with writing connectors that can send data to the Kognifai EdgeGateway. 
 
-**3.**	A combination of **1)** and **2)**. The Kognifai EdgeGateway are available in several distributions, and a distribution will contain a set of integrated connectors and endpoints to which clients can send data.
+**3.**	A combination of **1)** and **2)**. The Kognifai EdgeGateways are available in several distributions, and a distribution will contain a set of integrated connectors and endpoints to which clients can send data.
