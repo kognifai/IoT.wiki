@@ -14,3 +14,5 @@ The following figure illustrates the Koginifai Connectors:
 #### Custom/System specific connectors 
 
 Connectors can be built using the Kognifai Edge connector SDK. These connectors will then be used to query client systems at the edge location and push data to the Kognfai Edge gateway over the MQTT protocol. The Kognifai Edge gateway will then receive, buffer and forward messages received.
+
+![](https://github.com/kognifai/IoT_Documentation/blob/master/PlatformRefArch.png?raw=true)
