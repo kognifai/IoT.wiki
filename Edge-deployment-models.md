@@ -18,3 +18,5 @@ There are several variants of how a lightweight edge solution might be deployed:
 The figure above, shows a deployment with an integrated connector which will poll or subscribe data from a source system and then forward it via our reliable transfer module.
 
 ![Edge Gateway Distribution with MQTT Endpoint](https://github.com/kognifai/IoT_Documentation/blob/master/Kgnifai%20Edge%20Gateway%20Distribution%20with%20MQTT%20endpoint.png?raw=true)
+
+The above figure shows a deployment where the connector SDK has used to write a custom/standalone connector, which talks to the Edge gateway over MQTT and sends packages serialized with protobuf. The Reliable transfer component will then transfer this data to the cloud.
