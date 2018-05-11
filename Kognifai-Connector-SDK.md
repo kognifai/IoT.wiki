@@ -1,3 +1,12 @@
+The following topics are covered in this section:
+
+[What do I need to create a connector ?]
+[Kognifai Connector SDK tools]
+[Sending messages to the Edge gateway from your own device connector]
+[Sending messages to the Edge gateway from your own device connector]
+
+--------------------------------------------------------------------------------------------------------------------------
+
 The following figure depicts the Kognifai Connector SDK that includs "Kognifai-  Edge, Kognifai- Data Processing Analytics and Management",  and "Presentation & Enterprise connectivity":
 
 ![](https://github.com/kognifai/IoT_Documentation/blob/master/PlatformRefArch.png?raw=true)
