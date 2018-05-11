@@ -25,12 +25,12 @@ The Kognfai IoT platform is comprised of the following parts:
 
 - [Edge gateway](https://github.com/kognifai/IoT_Documentation/wiki#edge-gateway)
 - [IoT device connectors](https://github.com/kognifai/IoT_Documentation/wiki#iot-device-connectors)
-- [Reliable and Secure transport](https://github.com/kognifai/IoT_Documentation/wiki#Reliable and Secure transport)
-- [IoT Event Hub](https://github.com/kognifai/IoT_Documentation/wiki#IoT Event Hub)
+- [Reliable and Secure transport](https://github.com/kognifai/IoT_Documentation/wiki#reliable-and-secure-transport)
+- [IoT Event Hub](https://github.com/kognifai/IoT_Documentation/wiki#iot-event-hub)
 - [Tools for remote configuration of Edge systems](https://github.com/kognifai/IoT_Documentation/wiki#Tools for remote configuration of Edge systems)
-- [Storage](https://github.com/kognifai/IoT_Documentation/wiki#Storage)
-- [Application framework](https://github.com/kognifai/IoT_Documentation/wiki#Application framework)
-- [Steam analytics capabilities](https://github.com/kognifai/IoT_Documentation/wiki#Steam analytics capabilities)
+- [Storage](https://github.com/kognifai/IoT_Documentation/wiki#storage)
+- [Presentation](https://github.com/kognifai/IoT_Documentation/wiki#presentation)
+- [Steam analytics](https://github.com/kognifai/IoT_Documentation/wiki#stream-analytics)
 
 ### Edge gateway
 The edge gateway connects the edge devices with the cloud. The Edge gateway will transfer your data securely to the cloud. If the internet connection is un-available, the edge-gateway will buffer data locally, and re-transmit once the internet connection is re-established. The Edge gateway comes with a set of integrated connectors which can be used to connect using common protocols such as for example OPC DA and OPC U/A.  The Edge gateway does also host endpoints to which thirdparties can send data which they want sent to the cloud. A connector SDK is also available for clients to write custom connectors which will send data to the Edge gateway.
@@ -38,7 +38,7 @@ The edge gateway connects the edge devices with the cloud. The Edge gateway will
 ### IoT device connectors
 The Kongifai Edge gateway comes with a set of integrated connnectors to connect to common source systems. In addition it is possible to build your own device connectors using the Kognifai Connector SDK. 
 
-### Reliable and secure transfer to the cloud
+### Reliable and secure transport
 The Kognifai Edge gateway will encrypt the data that is sent to the cloud and all communication with the cloud happens in a secure manner. The Edge gateway solution is also buffering data and in the event of a loss of the internet connection, data will be re-sent to the cloud when the connection comes back up. 
 
 ### IoT Event HUB
