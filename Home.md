@@ -18,3 +18,16 @@ The Kognifai IoT platform will enable you to:
 - Use the data from the edge direcly in your on-premise applications via the api's exposed by the Kognifai cloud solutions
 - Monitor edge installations for intrusion attempts
 - Deploy storage, calculation and presentation capabilities at the Edge
+
+# Part and Parcel of Kognifai IoT platform
+
+The Kognfai IoT platform is comprised of the following parts:
+
+- Edge gateway 
+- IoT device connectors
+- Reliable and Secure transport
+- IoT Event Hub
+- Tools for remote configuration of Edge systems
+- Storage
+- Application framework
+- Steam analytics capabilities
