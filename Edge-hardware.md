@@ -26,3 +26,7 @@ To create a connector, you need a client library which understands the **_MQTT s
 - In order to send messages to the Kognifai edge gateway, you just publish messages to a MQTT topic
 
 You need to send messages which are serialized in such a way that the Kognifai Edge Gateway understands them:
+
+- The Kognifai Edge Gateway uses Google protobuf for serialization
+- The protobuf schema is part of the Connector SDK
+- Since both MQTT and Protobuf are supported in a wide range of programming languages, it will be possible to create connectors using almost any programming language
