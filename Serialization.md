@@ -21,3 +21,16 @@ Here is the Protobuf Schema explained through following figure:
 - Each of the messages are serialized to a byte array and inserted into a “MessageWrapper”. 
 - An array of “MessageWrappers” will be compressed and put into a “MessageArrayContainer”. Since this compression will operate on a number of messages,the compression ratio will be higher compared to compressing  just individual messages.
 - Once the MessageArrayContainer is prepared, it will be sent to the consumer using the MQTT protocol.
+
+For more information on Protocol Buffers, refer:: https://developers.google.com/protocol-buffers/
+
+# Protobuf schema and message routing
+
+ The prootobuf MessageWrapper object can contain any message inside, serialized as a byte array.
+
+- In order to facilitate routing on the cloud side, we use a subprotocol number to indicate what area the message is related to. 
+- Timeseries data will use subprotocol 0.
+- Within each subprotocol each message type will have a unique message number, which can then be used for more fine-grained message routing within a message handler for that sub protocol in the cloud.
+
+![](https://github.com/kognifai/IoT_Documentation/blob/master/Protobuf%20Schema.png?raw=true)
+
