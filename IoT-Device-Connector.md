@@ -1,4 +1,5 @@
-Kognifai Edge Gateway supports two types of connectors Integrated Connectors and Custom/System specific connectors. In this section, you will learn about these two types of connectors and how they are different with each other.
+Kognifai Edge Gateway supports two types of connectors; Integrated Connectors and Custom/System specific connectors. 
+In this section, you will learn about these two types of connectors and how they are different with each other.
 
 The following figure illustrates the Koginifai Connectors:
 ![](https://github.com/kognifai/IoT_Documentation/blob/master/Kognifai%20Connectors%20.png?raw=true)
