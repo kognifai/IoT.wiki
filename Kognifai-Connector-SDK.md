@@ -1,17 +1,6 @@
-# IoT Device Connectors
+The following figure depicts the Kognifai Connector SDK that includs "Kognifai-  Edge, Kognifai- Data Processing Analytics and Management",  and "Presentation & Enterprise connectivity":
 
-Kognifai Edge Gateway supports two types of connectors **Integrated Connectors** and **Custom/System specific connectors**. In this section, you will learn about these two types of connectors and how they are different with each other.
-
-The following figure illustrates the Koginifai Connectors:
-![Integrated Connectors](https://github.com/kognifai/IoT_Documentation/blob/master/Kognifai%20Connectors%20.png?raw=true)
-
- Integrated connectors are part of the Kognifai Edge software build. They work as clients to consume data from third party systems for example OPC DA or OPC U/A servers. Integrated connectors can be managed and re-configured from a remote location.
-
-#### Custom/System specific connectors 
-
-Connectors can be built using the Kognifai Edge connector SDK. These connectors will then be used to query client systems at the edge location and push data to the Kognfai Edge gateway over the MQTT protocol. The Kognifai Edge gateway will then receive, buffer and forward messages received.
-
-![](https://github.com/kognifai/IoT_Documentation/blob/master/PlatformRefArch.png?raw=true)
+![](![](https://github.com/kognifai/IoT_Documentation/blob/master/PlatformRefArch.png?raw=true))
 
 ## What do I need to create a connector ?
 
@@ -26,3 +15,19 @@ You need to send messages which are serialized in such a way that the Kognifai E
 - The Kognifai Edge Gateway uses Google protobuf for serialization
 - The protobuf schema is part of the Connector SDK
 - Since both MQTT and Protobuf are supported in a wide range of programming languages, it will be possible to create connectors using almost any programming language
+
+## Kognifai Connector SDK tools
+- Protobuf definitions for standardized messages
+- Nuget package for serialization for clients using .Net [link]
+- Nuget package A MQTT client [link]
+- Examples of "how to create a connector" (Click here to find the example to create a connector)
+
+## Sending messages to the Edge gateway from your own device connector
+
+MQTT is a simple and lightweight protocol which is used in many IoT scenarios.
+
+The Edgegateway can be deployed with a MQTT endpoint. Once the Edgegateway is started, it will start its MQTT service. Custom connectors can then connect to the Edgegateway using the standard MQTT on port 1883.
+
+As MQTT libraries are available in many programming languages you are not required to use the MQTT client library that comes with the connector SDK, you can use any library which implements the MQTT standard properly. If you are implementing your connector using C#, we reccomend that you use the MQTT client libaries bundled with the Connector SDK. The Kognifai.m2mqtt is a fork of the widely used m2mqtt library and it is available from nuget.org
+
+In order for the messages to be understood by the edge gateway, they must be serialized with google protobuf, using the Kognifai Edge protobuf schema.
