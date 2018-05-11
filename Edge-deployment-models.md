@@ -13,4 +13,4 @@ There are several variants of how a lightweight edge solution might be deployed:
 
 **3.**	A combination of **1)** and **2)**. The Kognifai EdgeGateways are available in several distributions, and a distribution will contain a set of integrated connectors and endpoints to which clients can send data.
 
-![](IoT_Documentation/Kognifai Edge Gateway Distribution.png)
+![Kognifai Edge Gateway Distribution](IoT_Documentation/Kognifai Edge Gateway Distribution.png)
