@@ -6,7 +6,7 @@ This article explains the components of Kognifai edge gateway and their placemen
 
 An edge gateway distribution is composed of multiple components:
 
-- A MQTT endpoint to which standalone connectors can send messages
+- An MQTT endpoint to which standalone connectors can send messages
 - Integrated connector(s),- components which act as clients to third party systems such as OPC servers etc
 - A configuration manager which ensures that each component has the configuration it needs.
 - Reliable transport,- this component will send data to the cloud. If the cloud connection is down, this component will buffer data to disk and re-send the data once the
