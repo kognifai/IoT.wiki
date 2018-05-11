@@ -1,4 +1,5 @@
-Welcome to the IoT_Documentation wiki!
+Welcome to the IoT_Documentation wiki! Here you will know more about IoT and Edge Connectors.
+
 
 # What is IoT ?
 
