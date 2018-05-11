@@ -1,7 +1,9 @@
 The following topics are covered in this section:
 
 [What do I need to create a connector ?](https://github.com/kognifai/IoT_Documentation/wiki/Kognifai-Connector-SDK#what-do-i-need-to-create-a-connector-)
+
 [Kognifai Connector SDK tools](https://github.com/kognifai/IoT_Documentation/wiki/Kognifai-Connector-SDK#kognifai-connector-sdk-tools)
+
 [Sending messages to the Edge gateway from your own device connector](https://github.com/kognifai/IoT_Documentation/wiki/Kognifai-Connector-SDK#sending-messages-to-the-edge-gateway-from-your-own-device-connector)
 
 
