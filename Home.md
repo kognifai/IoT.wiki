@@ -19,7 +19,7 @@ The Kognifai IoT platform will enable you to:
 - Monitor edge installations for intrusion attempts
 - Deploy storage, calculation and presentation capabilities at the Edge
 
-# Part and Parcel of Kognifai IoT platform
+## Part and Parcel of Kognifai IoT platform
 
 The Kognfai IoT platform is comprised of the following parts:
 
