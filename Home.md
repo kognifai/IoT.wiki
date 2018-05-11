@@ -1,8 +1,8 @@
 Welcome to the IoT_Documentation wiki! 
 
 Explore these pages to know more about IoT and Edge Connectors. In this section, we talk about:
-[What is IoT] (https://github.com/kognifai/IoT_Documentation/wiki#what-is-iot-)
-[What can you achieve with Kognifai IoT Platform?] (https://github.com/kognifai/IoT_Documentation/wiki#what-can-you-achieve-with-kognifai-iot-platform?)
+[What is IoT](https://github.com/kognifai/IoT_Documentation/wiki#what-is-iot-)
+[What can you achieve with Kognifai IoT Platform?](https://github.com/kognifai/IoT_Documentation/wiki#what-can-you-achieve-with-kognifai-iot-platform?)
 [Part and Parcel of Kognifai IoT platform]
 
 # What is IoT ?
