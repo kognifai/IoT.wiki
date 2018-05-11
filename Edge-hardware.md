@@ -19,4 +19,10 @@ Connectors can be built using the Kognifai Edge connector SDK. These connectors 
 
 ## What do I need to create a connector ?
 
-To create a connector, you need a client library which understands the **__MQTT standard__** :
+To create a connector, you need a client library which understands the **_MQTT standard_** :
+
+- MQTT is a popular and wellknown publish subscribe protocol
+- The Kognfai Edge gateway hosts a MQTT server endpoint
+- In order to send messages to the Kognifai edge gateway, you just publish messages to a MQTT topic
+
+You need to send messages which are serialized in such a way that the Kognifai Edge Gateway understands them:
