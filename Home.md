@@ -27,7 +27,7 @@ The Kognfai IoT platform is comprised of the following parts:
 - [IoT device connectors](https://github.com/kognifai/IoT_Documentation/wiki#iot-device-connectors)
 - [Reliable and Secure transport](https://github.com/kognifai/IoT_Documentation/wiki#reliable-and-secure-transport)
 - [IoT Event Hub](https://github.com/kognifai/IoT_Documentation/wiki#iot-event-hub)
-- [Tools for remote configuration of Edge systems]https://github.com/kognifai/IoT_Documentation/wiki#iot-cloud-dispatcher)
+- [Tools for remote configuration of Edge systems](https://github.com/kognifai/IoT_Documentation/wiki#iot-cloud-dispatcher)
 - [Storage](https://github.com/kognifai/IoT_Documentation/wiki#storage)
 - [Presentation](https://github.com/kognifai/IoT_Documentation/wiki#presentation)
 - [Steam analytics](https://github.com/kognifai/IoT_Documentation/wiki#stream-analytics)
