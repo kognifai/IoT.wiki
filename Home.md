@@ -23,7 +23,7 @@ The Kognifai IoT platform will enable you to:
 
 The Kognfai IoT platform is comprised of the following parts:
 
-- [Edge gateway] {Edge gateway}
+- [Edge gateway] {github.com/kognifai/IoT_Documentation/wiki#edge-gateway}
 - IoT device connectors
 - Reliable and Secure transport
 - IoT Event Hub
