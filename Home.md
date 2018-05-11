@@ -8,13 +8,13 @@ The Internet of things (IoT) is the inter-networking of physical devices, vehicl
 
 The Kognifai IoT platform will enable you to:
 
-•	Connect to a wide variety of source systems
-•	Remotely configure the edge systems in a safe and secure manner
-•	Efficiently manage a fleet of edge installations from the cloud
-•	Transport data to and from the cloud in a reliable manner
-•	Buffer data locally at the Edge when the internet connection is down
-•	Stream data into your cloud applications 
-•	Make data available for processing in cloud analytics applications
-•	Use the data from the edge direcly in your on-premise applications via the api's exposed by the Kognifai cloud solutions
-•	Monitor edge installations for intrusion attempts
-•	Deploy storage, calculation and presentation capabilities at the Edge
+- Connect to a wide variety of source systems
+- Remotely configure the edge systems in a safe and secure manner
+- Efficiently manage a fleet of edge installations from the cloud
+- Transport data to and from the cloud in a reliable manner
+- Buffer data locally at the Edge when the internet connection is down
+- Stream data into your cloud applications 
+- Make data available for processing in cloud analytics applications
+- Use the data from the edge direcly in your on-premise applications via the api's exposed by the Kognifai cloud solutions
+- Monitor edge installations for intrusion attempts
+- Deploy storage, calculation and presentation capabilities at the Edge
