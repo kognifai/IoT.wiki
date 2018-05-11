@@ -1,1 +1,0 @@
-This section talks about IoT documentation and Edge Connector!
