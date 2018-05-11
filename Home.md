@@ -24,13 +24,13 @@ The Kognifai IoT platform will enable you to:
 The Kognfai IoT platform is comprised of the following parts:
 
 - [Edge gateway](https://github.com/kognifai/IoT_Documentation/wiki#edge-gateway)
-- [IoT device connectors] (https://github.com/kognifai/IoT_Documentation/wiki#IoT device connectors)
-- [Reliable and Secure transport] (https://github.com/kognifai/IoT_Documentation/wiki#Reliable and Secure transport)
-- [IoT Event Hub] (https://github.com/kognifai/IoT_Documentation/wiki#IoT Event Hub)
-- [Tools for remote configuration of Edge systems] (https://github.com/kognifai/IoT_Documentation/wiki#Tools for remote configuration of Edge systems)
-- [Storage] (https://github.com/kognifai/IoT_Documentation/wiki#Storage)
-- [Application framework] (https://github.com/kognifai/IoT_Documentation/wiki#Application framework)
-- [Steam analytics capabilities] (https://github.com/kognifai/IoT_Documentation/wiki#Steam analytics capabilities)
+- [IoT device connectors](https://github.com/kognifai/IoT_Documentation/wiki#IoT device connectors)
+- [Reliable and Secure transport](https://github.com/kognifai/IoT_Documentation/wiki#Reliable and Secure transport)
+- [IoT Event Hub](https://github.com/kognifai/IoT_Documentation/wiki#IoT Event Hub)
+- [Tools for remote configuration of Edge systems](https://github.com/kognifai/IoT_Documentation/wiki#Tools for remote configuration of Edge systems)
+- [Storage](https://github.com/kognifai/IoT_Documentation/wiki#Storage)
+- [Application framework](https://github.com/kognifai/IoT_Documentation/wiki#Application framework)
+- [Steam analytics capabilities](https://github.com/kognifai/IoT_Documentation/wiki#Steam analytics capabilities)
 
 ### Edge gateway
 The edge gateway connects the edge devices with the cloud. The Edge gateway will transfer your data securely to the cloud. If the internet connection is un-available, the edge-gateway will buffer data locally, and re-transmit once the internet connection is re-established. The Edge gateway comes with a set of integrated connectors which can be used to connect using common protocols such as for example OPC DA and OPC U/A.  The Edge gateway does also host endpoints to which thirdparties can send data which they want sent to the cloud. A connector SDK is also available for clients to write custom connectors which will send data to the Edge gateway.
