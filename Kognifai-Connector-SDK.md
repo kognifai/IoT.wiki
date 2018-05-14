@@ -11,7 +11,7 @@ The following topics are covered in this section:
 
 The following figure depicts the Kognifai Connector SDK that includs "Kognifai-  Edge, Kognifai- Data Processing Analytics and Management",  and "Presentation & Enterprise connectivity":
 
-![](https://github.com/kognifai/IoT_Documentation/blob/master/PlatformRefArch.png?raw=true)
+![](https://github.com/kognifai/IoT_Documentation/blob/master/IoT_Images/PlatformRefArch.png?raw=true)
 
 ## What do I need to create a connector ?
 
