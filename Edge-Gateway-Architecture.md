@@ -2,7 +2,7 @@ This article explains the components of Kognifai edge gateway and their placemen
 
  The following diagram illustrates how multiple components of the Kognifai edge gateway are distributed and communicate with each other in the edge gateway:
 
-![Kognifai Edge Gateway Distribution](https://github.com/kognifai/IoT_Documentation/blob/master/Kognifai%20Edge%20Gateway%20Distribution.png?raw=true)
+![Kognifai Edge Gateway Distribution](https://github.com/kognifai/IoT_Documentation/blob/master/IoT_Images/Kognifai%20Edge%20Gateway%20Distribution.png?raw=true)
 
 An edge gateway distribution is composed of multiple components:
 
